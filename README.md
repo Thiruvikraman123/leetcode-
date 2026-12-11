@@ -79,6 +79,7 @@
 | [3798-largest-even-number](https://github.com/Thiruvikraman123/leetcode-/tree/master/3798-largest-even-number) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Thiruvikraman123/leetcode-/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [3921-score-validator](https://github.com/Thiruvikraman123/leetcode-/tree/master/3921-score-validator) |
+| [3983-subsequence-after-one-replacement](https://github.com/Thiruvikraman123/leetcode-/tree/master/3983-subsequence-after-one-replacement) |
 ## Enumeration
 |  |
 | ------- |
@@ -352,6 +353,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Thiruvikraman123/leetcode-/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Thiruvikraman123/leetcode-/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Thiruvikraman123/leetcode-/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
+| [3983-subsequence-after-one-replacement](https://github.com/Thiruvikraman123/leetcode-/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
