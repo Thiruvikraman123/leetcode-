@@ -67,6 +67,7 @@
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Thiruvikraman123/leetcode-/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Thiruvikraman123/leetcode-/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Thiruvikraman123/leetcode-/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2262-total-appeal-of-a-string](https://github.com/Thiruvikraman123/leetcode-/tree/master/2262-total-appeal-of-a-string) |
 | [2325-decode-the-message](https://github.com/Thiruvikraman123/leetcode-/tree/master/2325-decode-the-message) |
 | [2437-number-of-valid-clock-times](https://github.com/Thiruvikraman123/leetcode-/tree/master/2437-number-of-valid-clock-times) |
 | [2785-sort-vowels-in-a-string](https://github.com/Thiruvikraman123/leetcode-/tree/master/2785-sort-vowels-in-a-string) |
@@ -115,6 +116,7 @@
 | [1331-rank-transform-of-an-array](https://github.com/Thiruvikraman123/leetcode-/tree/master/1331-rank-transform-of-an-array) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Thiruvikraman123/leetcode-/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1796-second-largest-digit-in-a-string](https://github.com/Thiruvikraman123/leetcode-/tree/master/1796-second-largest-digit-in-a-string) |
+| [2262-total-appeal-of-a-string](https://github.com/Thiruvikraman123/leetcode-/tree/master/2262-total-appeal-of-a-string) |
 | [2325-decode-the-message](https://github.com/Thiruvikraman123/leetcode-/tree/master/2325-decode-the-message) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Thiruvikraman123/leetcode-/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Thiruvikraman123/leetcode-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -389,6 +391,7 @@
 | [0907-sum-of-subarray-minimums](https://github.com/Thiruvikraman123/leetcode-/tree/master/0907-sum-of-subarray-minimums) |
 | [1137-n-th-tribonacci-number](https://github.com/Thiruvikraman123/leetcode-/tree/master/1137-n-th-tribonacci-number) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Thiruvikraman123/leetcode-/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [2262-total-appeal-of-a-string](https://github.com/Thiruvikraman123/leetcode-/tree/master/2262-total-appeal-of-a-string) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Thiruvikraman123/leetcode-/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Counting Sort
 |  |
