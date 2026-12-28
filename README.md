@@ -212,6 +212,7 @@
 | [3875-construct-uniform-parity-array-i](https://github.com/Thiruvikraman123/leetcode-/tree/master/3875-construct-uniform-parity-array-i) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Thiruvikraman123/leetcode-/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3921-score-validator](https://github.com/Thiruvikraman123/leetcode-/tree/master/3921-score-validator) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Thiruvikraman123/leetcode-/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Binary Search
 |  |
 | ------- |
@@ -238,6 +239,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/Thiruvikraman123/leetcode-/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/Thiruvikraman123/leetcode-/tree/master/0724-find-pivot-index) |
 | [1732-find-the-highest-altitude](https://github.com/Thiruvikraman123/leetcode-/tree/master/1732-find-the-highest-altitude) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Thiruvikraman123/leetcode-/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Simulation
 |  |
 | ------- |
